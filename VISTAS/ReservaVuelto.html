@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reserva Vuelo</title>
+
+<link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+<link rel="stylesheet" href="../CSS/RerservaVuelo.css">
+</head>
+
+<body>
+  <div class="titulo text-center my-4">
+  <div class="titulo-marco">
+    <h1 class="titulo-principal">✈️ Reserva de Vuelos TIRIN ✈️</h1>
+    <p class="subtitulo">Tu viaje comienza aquí 🌎</p>
+  </div>
+</div>
+
+
+
+  <div class="container mt-5 d-flex justify-content-center align-items-center">
+    <form id="formReserva" class="form-box">
+      <fieldset>
+        <legend>Formulario Reserva📋</legend><br>
+
+        <fieldset>
+          <legend>Nombres Apellidos</legend>
+          <label for="nombres">Nombres Completos👤</label>
+          <input type="text" id="nombres" name="nombres" class="form-control" required>
+
+          <label for="apellidos" class="mt-2">Apellidos Completos👤</label>
+          <input type="text" id="apellidos" name="apellidos" class="form-control" required>
+        </fieldset><br>
+
+        <fieldset>
+          <legend>Correo/Telefono</legend>
+          <label for="correo">Correo Electrónico📩</label>
+          <input type="email" id="correo" name="correo" class="form-control" required>
+
+          <label for="telefono" class="mt-2">Teléfono📞</label>
+          <input type="tel" id="telefono" name="telefono" class="form-control" required>
+        </fieldset><br>
+
+        <fieldset>
+          <legend>Destino🌍</legend>
+          <div class="d-flex align-items-center gap-3 flex-wrap">
+            <div>
+              <label for="direccion">Destino📌</label>
+              <select id="direccion" name="direccion" class="form-select" required>
+                <option value="">Seleccione una opción</option>
+                <option value="Irlanda">Irlanda</option>
+                <option value="Mexico">México</option>
+                <option value="Colobia">Colombia</option>
+              </select>
+            </div>
+            <div id="infoDestino" class="info-destino"></div>
+          </div>
+        </fieldset><br>
+
+       <fieldset>
+  <legend>Ida/Regreso 🔄</legend>
+
+  <div class="row align-items-center mb-3">
+    <div class="col-md-6 d-flex align-items-center gap-2">
+      <input type="checkbox" id="chkIda" checked class="form-check-input">
+      <label for="ida" class="form-label mb-0">Ida ↪️</label>
+      <input type="date" id="ida" name="ida" class="form-control" required>
+    </div><br>
+
+    <div class="col-md-6 d-flex align-items-center gap-2">
+      <input type="checkbox" id="chkRegreso" checked class="form-check-input">
+      <label for="regreso" class="form-label mb-0">Regreso ↩️</label>
+      <input type="date" id="regreso" name="regreso" class="form-control">
+    </div><br>
+  </div>
+
+  <div class="d-flex align-items-center gap-3 mt-3 flex-wrap">
+    <div>
+      <label for="clase">Clase ✈️</label>
+      <select id="clase" name="Clase" class="form-select" required>
+        <option value="">Seleccione una opción</option>
+        <option value="Economica">Económica</option>
+        <option value="Premium">Premium</option>
+      </select>
+    </div>
+    <div id="infoClase" class="info-destino"></div>
+  </div>
+</fieldset><br>
+
+
+
+      <div class="guardar text-center">
+        <input type="submit" id="guardar" name="guardar" value="Guardar" class="btn btn-primary px-4">
+      </div>
+    </form>
+  </div>
+
+<div class="containerguardadas mt-5" id="reservasGuardadas"></div>
+	  
+  <footer class="footer mt-5">
+    <div class="footer-content">
+      <p>© 2025 Reserva de Vuelos Tiririn| Todos los derechos reservados</p>
+      <p>📞 +593 9797 65 137 | ✉️ contacto@vuelosperez.com</p>
+    </div>
+  </footer>
+
+  <script src="../VISTAS/js/ReservaVuelo.js"></script>
+</body>
+</html>
+
+
+

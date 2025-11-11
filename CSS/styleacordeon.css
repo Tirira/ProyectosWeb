@@ -1,0 +1,55 @@
+@charset "utf-8";
+
+body {
+	
+  background-color: #F4E8E8;
+  font-family: "Times New Roman", sans-serif;
+}
+
+h2 {
+	font-size: 30px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0A0A0A;
+	font-family: Cambria, "Hoefler Text", "Liberation Serif";
+}
+
+
+.accordion-button {
+  font-size: 20px;	
+  text-align:center; 	
+  padding: 15px;
+  background-color: #DEE4BE;
+  color: #000;
+  border: medium;
+  width: 100%;
+  max-width: 700px;
+  padding: 13px;
+  font-size: 16px;
+  margin: 10px auto;
+  display: block;
+  border-radius: 5px;
+}
+
+details[open] .accordion-button {
+  background-color: #969090;
+  color: #fff;
+}
+
+.accordion-body input,
+.accordion-body textarea {
+  width: 100%;
+  max-width: 700px;
+  padding: 13px;
+  font-size: 16px;
+  margin: 10px auto;
+  display: block;
+  border-radius: 5px;
+   
+}
+
+.accordion-body textarea {
+  min-height: 12px;
+  resize: vertical;
+}
+

@@ -1,0 +1,167 @@
+/* CSS Document */
+
+@charset "utf-8";
+
+/* Fondo general */
+body {
+  background-image: url("../Img/cielo.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Título */
+.titulo {
+  text-align: center;
+  margin: 0;
+  width: 100%;
+}
+
+.titulo-marco {
+  width: 100%;
+  padding: 10px 0;
+  border-top: 1.5px solid #; /* azul muy claro */
+  border-bottom: 1.5px solid #d6e4f0;
+  background-color: #A8A1A2; /* casi blanco con un leve tono azulado */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.titulo-principal {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #305a89; /* azul suave */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.titulo-principal span {
+  color: #4a8fd1; /* azul celeste amigable */
+}
+
+.subtitulo {
+  font-size: 1rem;
+  color: #6c757d;
+  font-style: italic;
+  margin: 0;
+}
+
+
+
+/* Formulario centrado */
+.container {
+  flex-grow: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  background-color: rgba(255, 255, 255, 0.96);
+
+  padding: 35px 40px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Fieldsets */
+fieldset {
+  border: 1px solid #007bff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #0056b3;
+}
+
+label {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Botón guardar */
+.guardar input[type="submit"] {
+  background-color: #0056b3;
+  color: white;
+  font-size: 1.1rem;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.guardar input[type="submit"]:hover {
+  background-color: #003d82;
+  transform: translateY(-2px);
+}
+
+/* Info destino/clase */
+.info-destino {
+  font-weight: 600;
+  color: #0d47a1;
+  background: #e3f2fd;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 4px solid #1976d2;
+  min-width: 200px;
+}
+
+/* Resumen del vuelo */
+.resumen-vuelo {
+  max-width: 700px;
+  margin: 30px auto;
+  background-color: #fff;
+  border-left: 6px solid #0056b3;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 🟨 Pie de página */
+.footer {
+  background-color: rgba(0, 86, 179, 0.9);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 0.95rem;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+.form-check-label {
+  font-weight: 600;
+  color: #0056b3;
+}
+
+.form-check-input {
+  transform: scale(1.2);
+  accent-color: #0056b3;
+  cursor: pointer;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #003366;
+}
+
+.containerguardadas{
+	max-width: 700px;
+  margin: 30px auto;
+  background-color: #fff;
+  border-left: 6px solid #0056b3;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}

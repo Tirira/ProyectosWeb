@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Inscripción de Mascota</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Inscripción de Mascota</h1>
+
+  <form>
+    <h3>Datos del Propietario</h3>
+
+    <label>Nombre del Propietario:</label>
+    <input type="text" name="nombreProp" required>
+
+    <label>Teléfono:</label>
+    <input type="tel" name="telefono" required>
+
+    <h3>Datos de la Mascota</h3>
+
+    <label>Nombre de la Mascota:</label>
+    <input type="text" name="nombreMascota" required>
+
+    <label>Especie:</label>
+    <select name="especie" required>
+      <option value="">Seleccione</option>
+      <option>Perro</option>
+      <option>Gato</option>
+      <option>Ave</option>
+      <option>Otro</option>
+    </select>
+
+    <label>Edad (años):</label>
+    <input type="number" name="edad" min="0" max="30">
+
+    <label>Sexo:</label>
+    <select name="sexo">
+      <option>Macho</option>
+      <option>Hembra</option>
+    </select>
+
+    <div class="botones">
+      <input type="submit" value="Registrar">
+    </div>
+  </form>
+
+</body>
+</html>

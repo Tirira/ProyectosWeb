@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripción de Mascota</title>
+  
+  <link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+</head>
+<body>
+	<table class= "table" width="145">
+  <div class="formulario-contenedor">
+	  
+    <h1>Formulario de Inscripción de Mascota</h1>
+
+    <form action="#" method="post">
+      <!-- Datos del Propietario -->
+      
+		  <div class="from-gropu col-lg-4 col-md-12 col-xs-12">
+        <legend>Datos del Propietario</legend>
+			  </div>
+		
+        <label for="nombreProp">Nombre Completo:</label>
+        <input type="text" id="nombreProp" name="nombreProp" required>
+		  </div>
+		
+			  <div class="from-gropu col-lg-4 col-md-12 col-xs-12">
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" required>
+	
+				  </div>
+		   <div class="from-gropu col-lg-4 col-md-12 col-xs-12">
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" name="email" required>
+			   </div>
+     
+
+      <!-- Datos de la Mascota -->
+      <fieldset>
+        <legend>Datos de la Mascota</legend>
+        <label for="nombreMascota">Nombre de la Mascota:</label>
+        <input type="text" id="nombreMascota" name="nombreMascota" required>
+
+        <label for="especie">Especie:</label>
+        <select id="especie" name="especie" required>
+          <option value="">Seleccione una opción</option>
+          <option value="perro">Perro</option>
+          <option value="gato">Gato</option>
+          <option value="ave">Ave</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="raza">Raza:</label>
+        <input type="text" id="raza" name="raza">
+
+        <label for="edad">Edad (en años):</label>
+        <input type="number" id="edad" name="edad" min="0" max="30">
+
+        <label for="sexo">Sexo:</label>
+        <select id="sexo" name="sexo">
+          <option value="macho">Macho</option>
+          <option value="hembra">Hembra</option>
+        </select>
+
+        <label for="observaciones">Observaciones:</label>
+        <textarea id="observaciones" name="observaciones" rows="3"></textarea>
+      </fieldset>
+
+
+      <div class="botones">
+        <input type="submit" value="Registrar Mascota">
+        <input type="reset" value="Limpiar Formulario">
+      </div>
+    </form>
+  </div>
+	</table>
+</body>
+</html>

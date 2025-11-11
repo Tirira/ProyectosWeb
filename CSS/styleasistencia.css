@@ -1,0 +1,73 @@
+@charset "utf-8";
+
+/* Fondo con gradiente */
+body {
+  background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+}
+
+/* Tarjeta del formulario */
+.form-card {
+  width: 100%;
+  max-width: 700px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  padding: 40px 50px;
+}
+
+/* Título */
+h3 {
+  color: #00796b;
+  font-weight: bold;
+}
+
+/* Etiquetas */
+.form-label {
+  color: #004d40;
+  font-weight: 600;
+}
+
+/* Campos */
+input.form-control,
+textarea.form-control {
+  border: 1px solid #00796b;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+input.form-control:focus,
+textarea.form-control:focus {
+  border-color: #004d40;
+  box-shadow: 0 0 8px rgba(0, 77, 64, 0.3);
+}
+
+/* Botones */
+.btn-primary {
+  background-color: #00796b;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+}
+
+.btn-primary:hover {
+  background-color: #004d40;
+}
+
+.btn-outline-secondary {
+  border-color: #00796b;
+  color: #00796b;
+  padding: 10px 25px;
+  font-size: 16px;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #00796b;
+  color: #ffffff;
+}
+
+
+

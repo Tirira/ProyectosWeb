@@ -1,0 +1,75 @@
+@charset "utf-8";
+
+
+body {
+  background-color: #7F7D7D;
+  font-family: "Times New Roman", sans-serif;
+}
+
+.form-container {
+  max-width: 950px;
+  margin: 80px auto;
+  padding: 60px;
+  background-color: #5B8FBF;
+  border-radius: 30px;
+  box-shadow: 0px 0px 15px rgba(5, 5, 5, 0.5);
+}
+
+
+.campo {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+label {
+  color: white;
+  font-weight: bold;
+  margin-right: 10px;
+  min-width: 90px;
+}
+
+.input-form {
+  background-color: #1E56A0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  height: 35px;
+  margin-right: 10px;
+}
+
+
+.input-form.corto {
+  width: 120px;
+}
+
+.input-form.medio {
+  width: 160px;
+}
+
+.input-form.largo {
+  width: 250px;
+}
+
+.input-form.ancho {
+  flex: 1;
+}
+
+
+.activo-label {
+  color: white;
+  font-weight: bold;
+  margin-left: 60px;
+  margin-right: 10px;
+}
+
+.checkbox-form {
+  transform: scale(1.3);
+}
+
+
+.input-form::placeholder {
+  color: #D6E4F0;
+}

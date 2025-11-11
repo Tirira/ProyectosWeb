@@ -1,0 +1,36 @@
+@charset "utf-8";
+body {
+    background-color: #7F7D7D;
+    font-family: Times New Roman, sans-serif;
+}
+
+.form-container {
+    max-width: 950px;
+    margin: 80px auto;
+    padding: 60px;
+    background-color: #5B8FBF;
+    border-radius: 30px;
+    box-shadow: 5px 5px 15px rgba(5,5,5,5.5);
+	font-size: 25px;
+	color: #0A0A0A;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0A0A0A;
+	font-family: Cambria, "Hoefler Text", "Liberation Serif";
+}
+
+.btn-custom {
+    background-color: #0d6efd;
+    color: white;
+	font-size: 20px;
+	text-align:center;
+	
+}
+
+.btn-custom:hover {
+    background-color: #0b5ed7;
+	
+}

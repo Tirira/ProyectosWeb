@@ -1,0 +1,69 @@
+¡<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro de Cita Médica</title>
+
+  <!-- Mantienes tu ruta local -->
+  <link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+</head>
+
+<body class="bg-light d-flex align-items-center justify-content-center vh-100">
+
+  <div class="card shadow-lg border-0" style="width: 100%; max-width: 600px;">
+    <div class="card-header bg-primary text-white text-center">
+      <h4 class="mb-0">Registro de Cita Médica</h4>
+    </div>
+
+    <div class="card-body p-4">
+      <form id="asistenciaForm">
+        <div class="mb-3">
+          <label for="nombres" class="form-label fw-semibold">Nombres</label>
+          <input type="text" class="form-control" id="nombres" name="nombres" placeholder="Ingrese sus nombres">
+        </div>
+
+        <div class="mb-3">
+          <label for="apellidos" class="form-label fw-semibold">Apellidos</label>
+          <input type="text" class="form-control" id="apellidos" name="apellidos" placeholder="Ingrese sus apellidos">
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label for="edad" class="form-label fw-semibold">Edad</label>
+            <input type="number" class="form-control" id="edad" name="edad" placeholder="Edad">
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <label for="cedula" class="form-label fw-semibold">Cédula / ID</label>
+            <input type="text" class="form-control" id="cedula" name="cedula" placeholder="Número de cédula">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label for="fecha" class="form-label fw-semibold">Fecha</label>
+            <input type="date" class="form-control" id="fecha" name="fecha">
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <label for="hora" class="form-label fw-semibold">Hora</label>
+            <input type="time" class="form-control" id="hora" name="hora">
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="motivo" class="form-label fw-semibold">Motivo de Consulta</label>
+          <textarea class="form-control" id="motivo" name="motivo" rows="3" placeholder="Describa brevemente el motivo"></textarea>
+        </div>
+
+        <div class="d-flex justify-content-end gap-2">
+          <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+          <button type="submit" class="btn btn-primary">Registrar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

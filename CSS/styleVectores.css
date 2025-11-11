@@ -1,0 +1,51 @@
+/* CSS Document */
+
+@charset "utf-8";
+
+
+body {
+  background-color: #FFFFFF;
+  font-family: "Times New Roman", sans-serif;
+}
+
+.form-container {
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 60px;
+  background-color: #5B8FBF;
+  border-radius: 30px;
+  box-shadow: 0px 0px 15px rgba(5, 5, 5, 0.5);
+}
+
+
+.campo {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.guardar{
+	background-color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+}
+
+label {
+  color: white;
+  font-weight: bold;
+  margin-right: 10px;
+  min-width: 90px;
+}
+
+.input-form {
+  background-color: #1E56A0;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 3px 7px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+
+
